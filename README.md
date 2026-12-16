@@ -1,1 +1,1 @@
-# CapiChess.github.io
+# capichess.github.io
