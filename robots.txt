@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agpacheco08-ai.github.io/sitemap.xml
+Sitemap: https://capichess.github.io/sitemap.xml
